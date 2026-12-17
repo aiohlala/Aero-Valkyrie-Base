@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>蒼穹之翼 AERO VALKYRIE — Official Website</title>
+  <meta name="description" content="致敬街機黃金時代的極速美少女彈幕射擊遊戲《蒼穹之翼 Aero Valkyrie》官方網站。">
+  <meta property="og:title" content="蒼穹之翼 AERO VALKYRIE">
+  <meta property="og:description" content="高速街機彈幕 × 女武神空戰 × 互動共創許願">
+  <meta property="og:image" content="assets/img/banner-trio.webp">
+  <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-nav">
+    <a class="brand" href="#hero">
+      <img src="assets/img/favicon.webp" alt="Aero Valkyrie" width="34" height="34">
+      <span><strong>蒼穹之翼</strong> <em>AERO VALKYRIE</em></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#valkyries" data-i18n="navValkyries">女武神</a>
+      <a href="#gallery" data-i18n="navGallery">視覺畫廊</a>
+      <a href="#cocreate" data-i18n="navCocreate">互動許願</a>
+      <a href="privacy.html" data-i18n="navCompliance">隱私與條款</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" class="lang-btn is-active" data-lang="zh">繁中</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+      <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <video id="heroVideo" class="hero-video" autoplay muted loop playsinline poster="assets/img/banner-trio.webp" aria-hidden="true">
+        <source src="assets/video/hero-bg.mp4" type="video/mp4">
+      </video>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-banner-frame">
+          <img
+            src="assets/img/banner-trio.webp"
+            alt="Aero Valkyrie Key Banner — Reina, Hirin & Sakurano"
+            class="hero-banner-img"
+            fetchpriority="high"
+            width="1600"
+            height="480"
+          >
+        </div>
+
+        <p class="hero-kicker" data-i18n="heroKicker">ARCADE BULLET-HELL SHOOTER</p>
+        <h1 class="hero-title">
+          <span class="title-main" data-i18n="heroTitlePart1">蒼穹</span><span class="title-accent" data-i18n="heroTitlePart2">之翼</span>
+        </h1>
+        <p class="hero-sub">A E R O &nbsp; V A L K Y R I E</p>
+        <p class="hero-tagline" data-i18n="heroTagline">極速街機彈幕 × 女武神空戰 × 玩家互動共創</p>
+
+        <div class="hero-actions">
+          <span class="status-pill" data-i18n="comingSoon">COMING SOON · MOBILE &amp; WEB</span>
+          <a class="cta-ghost" href="#valkyries" data-i18n="exploreCta">探索女武神 ↓</a>
+        </div>
+      </div>
+
+      <button type="button" id="motionToggle" class="motion-toggle" aria-label="Pause background video">
+        ⏸ <span data-i18n="pauseMotion">暫停動態</span>
+      </button>
+    </section>
+
+    <!-- VALKYRIE ROSTER STAGE -->
+    <section id="valkyries" class="section roster-section">
+      <div class="section-head">
+        <p class="eyebrow">VALKYRIE ROSTER</p>
+        <h2 data-i18n="rosterTitle">女武神與專屬戰機</h2>
+      </div>
+
+      <div class="roster-tabs" role="tablist" aria-label="Valkyries" id="rosterTabs"></div>
+
+      <div class="roster-stage" id="rosterStage">
+        <div class="stage-visual">
+          <button type="button" class="stage-art-btn" id="stageArtBtn" aria-label="Zoom Valkyrie artwork">
+            <img id="stagePilotImg" src="assets/img/pilot-hayate.webp" alt="Hirin" width="1536" height="1024">
+            <span class="zoom-chip" data-i18n="tapZoom">點擊放大</span>
+          </button>
+          <img id="stageFighterImg" class="stage-fighter" src="assets/img/fighter-hayate.png" alt="Hayate Fighter" width="280" height="360">
+        </div>
+
+        <div class="stage-panel">
+          <div class="panel-top">
+            <div>
+              <span class="role-badge" id="stageRole">高速突擊型</span>
+              <h3 class="pilot-heading" id="stageName">緋凜 <span>HIRIN</span></h3>
+              <p class="fighter-sub" id="stageFighterName">HAYATE 疾風</p>
+            </div>
+            <div class="chibi-box">
+              <video id="stageChibiVideo" autoplay muted loop playsinline width="132" height="132" aria-label="Chibi companion animation">
+                <source src="assets/video/chibi-hirin.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+
+          <blockquote class="pilot-quote" id="stageQuote">「速度就是我的答案，火神砲全開！」</blockquote>
+
+          <div class="ult-pill">
+            <span class="ult-label">ULT</span>
+            <strong id="stageUlt">紅蓮・音速幻影斬</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISUAL GALLERY -->
+    <section id="gallery" class="section gallery-section">
+      <div class="section-head">
+        <p class="eyebrow">KEY VISUALS &amp; GALLERY</p>
+        <h2 data-i18n="galleryTitle">精選視覺畫廊</h2>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <button type="button" class="gal-card gal-wide" data-src="assets/img/kv-ouka-sky.webp" data-cap="櫻華 OUKA · 蒼穹櫻吹雪巡航">
+          <img src="assets/img/kv-ouka-sky.webp" alt="Ouka fighter and twin robot BITs in sky" loading="lazy" width="1200" height="900">
+        </button>
+        <button type="button" class="gal-card" data-src="assets/img/art-sakurano-bouquet.webp" data-cap="櫻乃 SAKURANO · 櫻花花束紀念視覺">
+          <img src="assets/img/art-sakurano-bouquet.webp" alt="Sakurano holding cherry blossom bouquet" loading="lazy" width="900" height="1125">
+        </button>
+        <button type="button" class="gal-card" data-src="assets/img/art-mira-stage.webp" data-cap="蜜拉 MIRA · 月光舞台視覺">
+          <img src="assets/img/art-mira-stage.webp" alt="Mira on crescent moon stage" loading="lazy" width="900" height="1200">
+        </button>
+        <button type="button" class="gal-card" data-src="assets/img/art-mira-snowboard.webp" data-cap="蜜拉 MIRA · 雪嶺極速滑板">
+          <img src="assets/img/art-mira-snowboard.webp" alt="Mira snowboarding in alpine snow" loading="lazy" width="900" height="1200">
+        </button>
+        <button type="button" class="gal-card" data-src="assets/img/gal-hirin-beach.webp" data-cap="緋凜 HIRIN · 盛夏海灘休假">
+          <img src="assets/img/gal-hirin-beach.webp" alt="Hirin summer beach illustration" loading="lazy" width="600" height="800">
+        </button>
+        <button type="button" class="gal-card" data-src="assets/img/gal-reina-yukata.webp" data-cap="雷娜 REINA · 夏夜祭典浴衣">
+          <img src="assets/img/gal-reina-yukata.webp" alt="Reina summer festival yukata" loading="lazy" width="600" height="800">
+        </button>
+        <button type="button" class="gal-card" data-src="assets/img/gal-tsukuyomi-yukata.webp" data-cap="月詠 TSUKUYOMI · 煙火祭典">
+          <img src="assets/img/gal-tsukuyomi-yukata.webp" alt="Tsukuyomi festival yukata" loading="lazy" width="600" height="800">
+        </button>
+        <button type="button" class="gal-card" data-src="assets/img/gal-mira-beach.webp" data-cap="蜜拉 MIRA · 熱帶海灘泳裝">
+          <img src="assets/img/gal-mira-beach.webp" alt="Mira tropical resort beach" loading="lazy" width="600" height="800">
+        </button>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CO-CREATION / WISH SECTION -->
+    <section id="cocreate" class="section wish-section">
+      <div class="section-head">
+        <p class="eyebrow">INTERACTIVE CO-CREATION</p>
+        <h2 data-i18n="wishTitle">互動式許願 · 由你決定下一位女武神</h2>
+        <p class="section-lead" data-i18n="wishLead">
+          在遊戲內直接許願票選下一位實裝女武神與全新關卡主題，與開發團隊共同打造蒼穹艦隊。
+        </p>
+      </div>
+
+      <div class="wish-grid">
+        <button type="button" class="wish-card" style="--accent:#ff5e8e" data-src="assets/img/wish-rin.webp" data-cap="櫻宮 凜 SAKURAMIYA RIN · 緋櫻變形機甲">
+          <img src="assets/img/wish-rin.webp" alt="Sakuramiya Rin key visual" loading="lazy" width="600" height="800">
+          <div class="wish-meta">
+            <span class="wish-tag" data-i18n="rinTag">緋櫻變形機甲</span>
+            <h3>櫻宮 凜</h3>
+            <p>SAKURAMIYA RIN</p>
+          </div>
+        </button>
+
+        <button type="button" class="wish-card" style="--accent:#2bf5a7" data-src="assets/img/wish-serena.webp" data-cap="賽蓮娜・沃爾特 SERENA VOLT · 極光稜鏡浮游">
+          <img src="assets/img/wish-serena.webp" alt="Serena Volt key visual" loading="lazy" width="600" height="800">
+          <div class="wish-meta">
+            <span class="wish-tag" data-i18n="serenaTag">極光稜鏡浮游</span>
+            <h3>賽蓮娜・沃爾特</h3>
+            <p>SERENA VOLT</p>
+          </div>
+        </button>
+
+        <button type="button" class="wish-card" style="--accent:#b56bff" data-src="assets/img/wish-lilith.webp" data-cap="莉莉絲・聖克萊爾 LILITH ST. CLAIR · 暗紫哥德聖柩">
+          <img src="assets/img/wish-lilith.webp" alt="Lilith St. Clair key visual" loading="lazy" width="600" height="800">
+          <div class="wish-meta">
+            <span class="wish-tag" data-i18n="lilithTag">暗紫哥德聖柩</span>
+            <h3>莉莉絲・聖克萊爾</h3>
+            <p>LILITH ST. CLAIR</p>
+          </div>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="rating-box" aria-label="Game age rating">
+        <div class="rating-badge">12+</div>
+        <div class="rating-text">
+          <strong data-i18n="ratingTitle">建議分級：輔12級（12+ / IARC 12+ / ESRB Teen）</strong>
+          <span data-i18n="ratingDesc">含輕微科幻戰鬥特效與動漫風格服裝，無寫實暴力或裸露內容。部分版本含選用內購或廣告。</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="privacy.html" data-i18n="linkPrivacy">隱私權政策 Privacy Policy</a>
+        <a href="terms.html" data-i18n="linkTerms">服務條款 Terms of Service</a>
+        <a href="support.html" data-i18n="linkSupport">支援與資料刪除 Support</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Aero Valkyrie Studio. All rights reserved.</p>
+  </footer>
+
+  <!-- Native Modal Lightbox (Modern Web Guidance: native <dialog closedby="any">) -->
+  <dialog id="lightbox" class="lightbox" closedby="any" aria-labelledby="lightboxCap">
+    <div class="lightbox-frame">
+      <form method="dialog" class="lightbox-top">
+        <h1 id="lightboxCap" class="lightbox-cap">Preview</h1>
+        <button type="submit" class="lightbox-close" aria-label="Close preview" autofocus>✕</button>
+      </form>
+      <img id="lightboxImg" src="" alt="">
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
