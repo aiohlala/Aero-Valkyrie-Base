@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>蒼穹之翼 AERO VALKYRIE — Official Website</title>
-  <meta name="description" content="AI 女武神小隊對決失控加密貨幣鏈王艦隊！致敬街機黃金時代的極速美少女彈幕射擊遊戲《蒼穹之翼 Aero Valkyrie》官方網站。">
+  <meta name="description" content="AI 女武神小隊對決失控加密鏈王艦隊！致敬街機黃金時代的極速美少女彈幕射擊遊戲《蒼穹之翼 Aero Valkyrie》官方網站。">
   <meta property="og:title" content="蒼穹之翼 AERO VALKYRIE">
   <meta property="og:description" content="AI 女武神 × 加密鏈王決戰 × 60 FPS 極速彈幕 × 互動共創許願">
   <meta property="og:image" content="assets/img/banner-trio.webp">
@@ -20,6 +20,7 @@
     <nav class="nav-links" aria-label="Primary">
       <a href="#valkyries" data-i18n="navValkyries">女武神</a>
       <a href="#world" data-i18n="navWorld">世界觀與鏈王</a>
+      <a href="#visuals" data-i18n="navVisuals">宣傳視覺</a>
       <a href="#gameplay" data-i18n="navGameplay">玩法特色</a>
       <a href="#cocreate" data-i18n="navCocreate">互動許願</a>
       <a href="privacy.html" data-i18n="navCompliance">隱私與條款</a>
@@ -56,7 +57,7 @@
           <span class="title-main" data-i18n="heroTitlePart1">蒼穹</span><span class="title-accent" data-i18n="heroTitlePart2">之翼</span>
         </h1>
         <p class="hero-sub">A E R O &nbsp; V A L K Y R I E</p>
-        <p class="hero-tagline" data-i18n="heroTagline">AI 女武神出擊 × 決戰加密鏈王艦隊 × 60 FPS 極速街機彈幕</p>
+        <p class="hero-tagline" data-i18n="heroTagline">AI 女武神出擊 × 決戰加密鏈王艦隊 × 極速街機彈幕</p>
 
         <div class="hero-actions">
           <span class="status-pill" data-i18n="comingSoon">COMING SOON · MOBILE &amp; WEB</span>
@@ -69,11 +70,11 @@
       </button>
     </section>
 
-    <!-- VALKYRIE ROSTER STAGE (Bust Portraits + Non-Working Q-Chibis) -->
+    <!-- VALKYRIE ROSTER STAGE (Focused strictly on the selected Valkyrie) -->
     <section id="valkyries" class="section roster-section">
       <div class="section-head">
         <p class="eyebrow">VALKYRIE ROSTER</p>
-        <h2 data-i18n="rosterTitle">AI 女武神與專屬戰機</h2>
+        <h2 data-i18n="rosterTitle">多位 AI 女武神與專屬戰機</h2>
       </div>
 
       <div class="roster-tabs" role="tablist" aria-label="Valkyries" id="rosterTabs"></div>
@@ -92,80 +93,88 @@
             <div>
               <span class="role-badge" id="stageRole">高速突擊型</span>
               <h3 class="pilot-heading" id="stageName">緋凜 <span>HIRIN</span></h3>
-              <p class="fighter-sub" id="stageFighterName">HAYATE 疾風</p>
+              <p class="fighter-sub" id="stageFighterName">疾風 HAYATE</p>
             </div>
             <div class="chibi-box">
-              <video id="stageChibiVideo" autoplay muted loop playsinline width="124" height="124" aria-label="Valkyrie Q-chibi idle animation">
-                <source src="assets/video/chibi-hirin.mp4" type="video/mp4">
-              </video>
-              <img id="stageChibiImg" class="chibi-static-img" src="assets/img/chibi-reina-front.webp" alt="Valkyrie Q-chibi" width="124" height="124" hidden>
+              <video id="stageChibiVideo" autoplay muted loop playsinline width="132" height="132" src="assets/video/chibi-hirin.mp4" aria-label="Valkyrie Q-chibi animation"></video>
             </div>
           </div>
 
           <blockquote class="pilot-quote" id="stageQuote">「速度就是我的答案，火神砲全開！」</blockquote>
 
-          <div class="ult-pill">
-            <span class="ult-label">ULT</span>
-            <strong id="stageUlt">紅蓮・音速幻影斬</strong>
-          </div>
-
-          <div class="stage-thumbs">
-            <button type="button" class="mini-showcase" data-src="assets/img/art-sakurano-bouquet.webp" data-cap="櫻乃 SAKURANO · 特別視覺">
-              <img src="assets/img/art-sakurano-bouquet.webp" alt="Sakurano visual" loading="lazy" width="320" height="400">
-            </button>
-            <button type="button" class="mini-showcase" data-src="assets/img/art-mira-stage.webp" data-cap="蜜拉 MIRA · 月光舞台視覺">
-              <img src="assets/img/art-mira-stage.webp" alt="Mira stage visual" loading="lazy" width="320" height="400">
-            </button>
-            <button type="button" class="mini-showcase" data-src="assets/img/art-mira-snowboard.webp" data-cap="蜜拉 MIRA · 雪嶺極速視覺">
-              <img src="assets/img/art-mira-snowboard.webp" alt="Mira snowboard visual" loading="lazy" width="320" height="400">
-            </button>
+          <div class="spec-grid">
+            <div class="spec-pill">
+              <span class="spec-label" data-i18n="labelWeapon">WEAPON</span>
+              <strong id="stageWeapon">疾風火神砲</strong>
+            </div>
+            <div class="spec-pill spec-ult">
+              <span class="spec-label">ULT</span>
+              <strong id="stageUlt">紅蓮・音速幻影斬</strong>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- WORLDVIEW & CRYPTO-BOSS WAR -->
+    <!-- WORLDVIEW & CRYPTO CHAIN LORDS -->
     <section id="world" class="section world-section">
       <div class="section-head">
         <p class="eyebrow">WORLDVIEW · AI VALKYRIES VS CHAIN LORDS</p>
-        <h2 data-i18n="worldTitle">AI 女武神 × 加密鏈王艦隊決戰</h2>
+        <h2 data-i18n="worldTitle">AI 女武神 × 各大加密鏈王艦隊決戰</h2>
         <p class="section-lead" data-i18n="worldLead">
-          近未來數位空域失控，象徵五大加密巨頭的機械戰艦封鎖蒼穹。由人類打造的 AI 女武神小隊駕馭超輕量戰機升空迎擊，突破層層彈幕奪回天空。
+          近未來數位空域失控，象徵各大加密勢力的巨型機械艦隊封鎖蒼穹。由人類打造的 AI 女武神小隊駕馭超輕量戰機升空迎擊，突破層層彈幕奪回天空。
         </p>
       </div>
 
-      <div class="world-hero-split">
-        <button type="button" class="world-kv-card" data-src="assets/img/kv-ouka-sky.webp" data-cap="蒼穹空戰主視覺 · 櫻華與雙子機甲僚機">
+      <div class="boss-row">
+        <button type="button" class="boss-card" data-src="assets/img/boss-sol.webp" data-cap="SOL 索拉納光速巡洋艦">
+          <img src="assets/img/boss-sol.webp" alt="SOL Boss" loading="lazy" width="160" height="160">
+          <strong>SOL</strong>
+          <span data-i18n="bossSol">光速巡洋艦</span>
+        </button>
+        <button type="button" class="boss-card" data-src="assets/img/boss-doge.webp" data-cap="DOGE 黃金柴犬重裝艦">
+          <img src="assets/img/boss-doge.webp" alt="DOGE Boss" loading="lazy" width="160" height="160">
+          <strong>DOGE</strong>
+          <span data-i18n="bossDoge">黃金柴犬艦</span>
+        </button>
+        <button type="button" class="boss-card" data-src="assets/img/boss-bonk.webp" data-cap="BONK 爆擊柴犬突擊艦">
+          <img src="assets/img/boss-bonk.webp" alt="BONK Boss" loading="lazy" width="160" height="160">
+          <strong>BONK</strong>
+          <span data-i18n="bossBonk">暗網突擊艦</span>
+        </button>
+        <button type="button" class="boss-card" data-src="assets/img/boss-eth.webp" data-cap="ETH 以太水晶方舟">
+          <img src="assets/img/boss-eth.webp" alt="ETH Boss" loading="lazy" width="160" height="160">
+          <strong>ETH</strong>
+          <span data-i18n="bossEth">水晶方舟</span>
+        </button>
+        <button type="button" class="boss-card" data-src="assets/img/boss-btc.webp" data-cap="BTC 黃金創世要塞">
+          <img src="assets/img/boss-btc.webp" alt="BTC Boss" loading="lazy" width="160" height="160">
+          <strong>BTC</strong>
+          <span data-i18n="bossBtc">創世黃金要塞</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- DEDICATED PROMO VISUAL SHOWCASE (Non-Spoiler) -->
+    <section id="visuals" class="section visuals-section">
+      <div class="section-head">
+        <p class="eyebrow">PROMOTIONAL KEY VISUALS</p>
+        <h2 data-i18n="visualsTitle">精選宣傳視覺</h2>
+      </div>
+
+      <div class="editorial-grid">
+        <button type="button" class="ed-card ed-lead" data-src="assets/img/kv-ouka-sky.webp" data-cap="櫻華 OUKA · 蒼穹櫻吹雪巡航">
           <img src="assets/img/kv-ouka-sky.webp" alt="Ouka fighter and twin robot BITs soaring across sky" loading="lazy" width="1200" height="900">
         </button>
-
-        <div class="boss-strip">
-          <div class="boss-card" data-src="assets/img/boss-sol.webp" data-cap="STAGE 1 · SOL 索拉納光速巡洋艦">
-            <img src="assets/img/boss-sol.webp" alt="SOL Boss" loading="lazy" width="160" height="160">
-            <strong>STAGE 1 · SOL</strong>
-            <span data-i18n="bossSol">光速巡洋艦</span>
-          </div>
-          <div class="boss-card" data-src="assets/img/boss-doge.webp" data-cap="STAGE 2 · DOGE 黃金柴犬重裝艦">
-            <img src="assets/img/boss-doge.webp" alt="DOGE Boss" loading="lazy" width="160" height="160">
-            <strong>STAGE 2 · DOGE</strong>
-            <span data-i18n="bossDoge">黃金柴犬艦</span>
-          </div>
-          <div class="boss-card" data-src="assets/img/boss-bonk.webp" data-cap="STAGE 3 · BONK 爆擊柴犬突擊艦">
-            <img src="assets/img/boss-bonk.webp" alt="BONK Boss" loading="lazy" width="160" height="160">
-            <strong>STAGE 3 · BONK</strong>
-            <span data-i18n="bossBonk">暗網突擊艦</span>
-          </div>
-          <div class="boss-card" data-src="assets/img/boss-eth.webp" data-cap="STAGE 4 · ETH 以太水晶方舟">
-            <img src="assets/img/boss-eth.webp" alt="ETH Boss" loading="lazy" width="160" height="160">
-            <strong>STAGE 4 · ETH</strong>
-            <span data-i18n="bossEth">水晶方舟</span>
-          </div>
-          <div class="boss-card" data-src="assets/img/boss-btc.webp" data-cap="STAGE 5 · BTC 黃金創世要塞">
-            <img src="assets/img/boss-btc.webp" alt="BTC Boss" loading="lazy" width="160" height="160">
-            <strong>STAGE 5 · BTC</strong>
-            <span data-i18n="bossBtc">創世黃金要塞</span>
-          </div>
-        </div>
+        <button type="button" class="ed-card" data-src="assets/img/art-sakurano-bouquet.webp" data-cap="櫻乃 SAKURANO · 櫻花紀念視覺">
+          <img src="assets/img/art-sakurano-bouquet.webp" alt="Sakurano holding cherry blossom bouquet" loading="lazy" width="900" height="1125">
+        </button>
+        <button type="button" class="ed-card" data-src="assets/img/art-mira-stage.webp" data-cap="蜜拉 MIRA · 月光舞台視覺">
+          <img src="assets/img/art-mira-stage.webp" alt="Mira on crescent moon stage" loading="lazy" width="900" height="1200">
+        </button>
+        <button type="button" class="ed-card" data-src="assets/img/art-mira-snowboard.webp" data-cap="蜜拉 MIRA · 雪嶺極速視覺">
+          <img src="assets/img/art-mira-snowboard.webp" alt="Mira snowboarding in alpine snow" loading="lazy" width="900" height="1200">
+        </button>
       </div>
     </section>
 
@@ -202,7 +211,7 @@
           <article class="feature-card">
             <div class="feat-icon">🔥</div>
             <div>
-              <h3 data-i18n="feat3Title">五位女武神・專屬華麗大招</h3>
+              <h3 data-i18n="feat3Title">多位女武神・專屬華麗大招</h3>
               <p data-i18n="feat3Desc">音速幻影斬、軌道電漿巨砲、十二新月亂舞、千本櫻機甲結界、滿月磁軌齊射，每架機體截然不同。</p>
             </div>
           </article>
@@ -210,20 +219,20 @@
             <div class="feat-icon">🎁</div>
             <div>
               <h3 data-i18n="feat4Title">通關解鎖秘密休假畫廊</h3>
-              <p data-i18n="feat4Desc">三種難度自由切換，擊敗五大鏈王解鎖各女武神專屬休假插畫，更多驚喜留待遊戲中親手開啟！</p>
+              <p data-i18n="feat4Desc">多元難度自由切換，擊敗各大鏈王解鎖女武神專屬休假插畫，更多驚喜留待遊戲中親手開啟！</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- INTERACTIVE CO-CREATION / WISH SECTION (Valkyries + Stages/Bosses) -->
+    <!-- INTERACTIVE CO-CREATION / WISH SECTION -->
     <section id="cocreate" class="section wish-section">
       <div class="section-head">
         <p class="eyebrow">INTERACTIVE CO-CREATION</p>
         <h2 data-i18n="wishTitle">互動式許願 · 共創下一位女武神與新關卡</h2>
         <p class="section-lead" data-i18n="wishLead">
-          在遊戲內雙許願系統中，玩家可同時票選想實裝的新女武神與全新 BOSS 關卡主題，與開發團隊共同決定更新方向。
+          在遊戲內互動許願系統中，玩家可同時票選想實裝的新女武神與全新 BOSS 關卡主題，與開發團隊共同決定更新方向。
         </p>
       </div>
 
