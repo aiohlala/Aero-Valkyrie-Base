@@ -367,15 +367,21 @@ if (!("closedBy" in HTMLDialogElement.prototype)) {
 
 motionToggle.addEventListener("click", () => {
   if (heroVideo.paused) {
-    heroVideo.play().catch(() => {});
+    heroVideo.play().then(updateMotionButtonLabel).catch(updateMotionButtonLabel);
   } else {
     heroVideo.pause();
   }
   updateMotionButtonLabel();
 });
 
+heroVideo.addEventListener("play", updateMotionButtonLabel);
+heroVideo.addEventListener("playing", updateMotionButtonLabel);
+heroVideo.addEventListener("pause", updateMotionButtonLabel);
+
 if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   heroVideo.pause();
+} else {
+  heroVideo.play().catch(updateMotionButtonLabel);
 }
 
 const navLang = (navigator.language || "zh").toLowerCase();
