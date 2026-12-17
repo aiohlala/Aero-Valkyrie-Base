@@ -587,8 +587,55 @@ dialog::backdrop {
 .doc-card p, .doc-card li { color: #c8daef; font-size: 0.92rem; }
 .doc-footer { text-align: center; padding: 1.5rem 1rem 2.5rem; color: #6b81a3; font-size: 0.82rem; border-top: 1px solid var(--border); }
 
+/* Store Split Cards (Solana dApp Store vs Google Play) */
+.status-pill-live {
+  background: rgba(20, 241, 149, 0.14);
+  border-color: rgba(20, 241, 149, 0.55);
+  color: #7ef7d4;
+}
+.store-split {
+  margin-top: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  text-align: left;
+}
+.store-card {
+  background: rgba(12, 22, 42, 0.78);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0.9rem 1.05rem;
+  backdrop-filter: blur(8px);
+}
+.store-card-solana {
+  border-color: rgba(20, 241, 149, 0.45);
+  box-shadow: 0 8px 28px rgba(20, 241, 149, 0.08);
+}
+.store-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #14f195;
+  margin-bottom: 0.25rem;
+}
+.store-tag-soon { color: #ffd28a; }
+.store-card strong {
+  display: block;
+  font-size: 0.98rem;
+  color: #fff;
+  margin-bottom: 0.25rem;
+}
+.store-card p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #b7cae6;
+}
+
 @media (max-width: 900px) {
   .nav-links { display: none; }
+  .store-split,
   .roster-stage,
   .gameplay-grid,
   .feature-list,
